@@ -1,26 +1,26 @@
 {
   "username": "Bilmpz",
-  "generated_at": "2026-11-30T19:09:35Z",
+  "generated_at": "2026-12-02T02:24:37Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 15459,
-  "active_days": 258,
-  "avg_per_active_day": 59.9,
+  "total_contributions": 15780,
+  "active_days": 260,
+  "avg_per_active_day": 60.7,
   "current_streak": {
-    "length": 98,
+    "length": 100,
     "start": "2026-08-25",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "longest_streak": {
-    "length": 98,
+    "length": 100,
     "start": "2026-08-25",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "best_day": {
     "date": "2026-11-30",
-    "count": 405
+    "count": 453
   },
   "monthly": [
     {
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 5365
+      "total": 5413
+    },
+    {
+      "month": "2026-12",
+      "total": 273
     }
   ],
   "days": [
@@ -1539,7 +1543,15 @@
     },
     {
       "date": "2026-11-30",
-      "count": 405
+      "count": 453
+    },
+    {
+      "date": "2026-12-01",
+      "count": 269
+    },
+    {
+      "date": "2026-12-02",
+      "count": 4
     }
   ]
 }
