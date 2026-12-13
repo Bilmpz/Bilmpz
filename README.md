@@ -1,7 +1,7 @@
 <!-- =========================
      Oliver Løbel • GitHub Profile README
      ========================= -->
-![Oliver Løbel](./banner.png)
+![Oliver Løbel](./bannerr.png)
 
 <div align="center">
 
