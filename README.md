@@ -27,7 +27,7 @@
   ·
   <a href="https://oliverlobel.dk/" target="_blank"><b>Website</b></a>
   ·
-  <a href="https://www.linkedin.com/in/oliver-l%C3%B8bel-6a7435369/" target="_blank"><b>LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/oliverlobel/" target="_blank"><b>LinkedIn</b></a>
   ·
   <a href="https://www.oliverlobel.dk/kontakt" target="_blank"><b>Kontakt</b></a>
 </p>
